@@ -1,0 +1,7 @@
+{
+  "name": "Diseño de Interiores IA",
+  "description": "Una aplicación de diseño de interiores impulsada por IA que transforma las fotos de tus habitaciones en conceptos profesionales al instante usando Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
